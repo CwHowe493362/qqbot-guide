@@ -27,8 +27,8 @@ QQ 号（NapCat 登录）
   "post_type": "message",
   "message_type": "group",     // 或 "private"
   "self_id": 123456789,
-  "user_id": 2060186058,        // 发消息的人
-  "group_id": 758124077,        // 群号（私聊没有）
+  "user_id": 123456789,        // 发消息的人
+  "group_id": 987654321,        // 群号（私聊没有）
   "message": [
     { "type": "text", "data": { "text": "在吗" } }
   ],
@@ -44,8 +44,8 @@ QQ 号（NapCat 登录）
 发消息，就是向 WebSocket 发一个「动作」：
 
 ```json
-{ "action": "send_private_msg", "params": { "user_id": 2060186058, "message": "在的" }, "echo": "1" }
-{ "action": "send_group_msg",   "params": { "group_id": 758124077,  "message": "在的" }, "echo": "2" }
+{ "action": "send_private_msg", "params": { "user_id": 123456789, "message": "在的" }, "echo": "1" }
+{ "action": "send_group_msg",   "params": { "group_id": 987654321,  "message": "在的" }, "echo": "2" }
 ```
 
 发图：`message` 用消息段 `{type:"image", data:{file:"base64://...."}}`（或给 URL）；发语音用 `record`。
