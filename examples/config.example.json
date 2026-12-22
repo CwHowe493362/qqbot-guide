@@ -1,0 +1,6 @@
+{
+  "wsUrl": "ws://127.0.0.1:3001",
+  "apiKey": "",
+  "baseUrl": "https://api.deepseek.com/chat/completions",
+  "model": "deepseek-chat"
+}
